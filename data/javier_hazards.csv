@@ -1,0 +1,18 @@
+id	name	feature_type	risk_level	barangay	latitude	longitude	capacity_or_notes	nearest_evacuation
+1	Brgy. Picas Norte	Flood	High	Picas Norte	10.7747	124.9888	Coastal and Bito River floodplain (~4.5 m ASL); prone to river swelling and storm surge.	Javier Municipal Evacuation Center in Brgy. Sta. Cruz (4.24 km W)
+2	Brgy. Batug	Flood	High	Batug	10.7775	124.9952	Coastal and Bito River outlet (~6.8 m ASL); low-lying river mouth inundation.	Javier Municipal Evacuation Center in Brgy. Sta. Cruz (4.90 km W)
+3	Brgy. Calzada	Flood	High	Calzada	10.7773	124.9994	Coastal plain (~8.2 m ASL); borders Leyte Gulf and Bito River drainage basin.	Javier Municipal Evacuation Center in Brgy. Sta. Cruz (5.36 km W)
+4	Brgy. Odiong	Flood	Moderate	Odiong	10.7529	124.9212	Riverine valley (~29.6 m ASL); sits along Sangat and Bito river tributaries.	Manlilisid Elementary School / Covered Court (2.13 km E)
+5	Brgy. Rizal	Flood	Moderate	Rizal	10.7778	124.9565	Lake Bito basin margin (~18.3 m ASL); agricultural plain west of Lake Bito.	Javier Municipal Evacuation Center in Brgy. Sta. Cruz (0.75 km NW)
+6	Brgy. Poblacion Zone 2	Flood	Low	Poblacion Zone 2	10.7904	124.9355	Urban town center (~33.2 m ASL); localized street drainage accumulation during heavy rain.	Javier Central School (0.27 km NE) or Javier National High School (0.46 km SE)
+7	Brgy. Guindapunan	Landslide	High	Guindapunan	10.7588	124.9009	Highland divide (~312.8 m ASL); steep roadcuts in upper Cadac-an/Bito watershed.	Manlilisid Elementary School / Covered Court (4.39 km E)
+8	Brgy. Manarug	Landslide	High	Manarug	10.8173	124.9007	Northwestern upland (~96.4 m ASL); steep mountain slopes near Mount Mahagnao.	Brgy. Binulho Evacuation Center (1.72 km SE)
+9	Brgy. Caraye	Landslide	High	Caraye	10.7202	124.9256	Southern upland (~86.0 m ASL); steep terrain along Buga River and Abuyog boundary.	Manlilisid Elementary School / Covered Court (4.04 km NNE)
+10	Brgy. Binulho Slopes	Landslide	Moderate	Binulho	10.809	124.914	Western mountain range; steep highland slopes bordering Baybay mountain divide.	Brgy. Binulho Evacuation Center (0.35 km S)
+11	Brgy. Laray	Landslide	Moderate	Laray	10.7973	124.9244	Western foothill (~51.6 m ASL); sloping terrain transitioning toward western ridges.	Javier Central School (1.58 km ESE)
+12	Brgy. Malitbogay	Landslide	Low	Malitbogay	10.7755	124.923	Interior foothill (~34.6 m ASL); rolling slopes along upper river valleys.	Javier National High School (2.35 km NE)
+13	Javier Municipal Evacuation Center	Evacuation Center	Safe	Santa Cruz	10.781	124.9505	Capacity: ~400-500 persons (~100 families); DPWH-built standard multi-purpose evacuation hub.	
+14	Brgy. Binulho Evacuation Center	Evacuation Center	Safe	Binulho	10.8065	124.9145	Capacity: ~150-250 persons (~30-50 families); dedicated highland barangay shelter.	
+15	Javier National High School	Evacuation Center	Safe	Poblacion Zone 1	10.789	124.9395	Capacity: ~600-900 persons (~120-180 families); primary secondary school evacuation campus.	
+16	Javier Central School	Evacuation Center	Safe	Poblacion Zone 1	10.7916	124.9376	Capacity: ~500-750 persons (~100-150 families); central elementary school shelter.	
+17	Manlilisid Elementary School / Court	Evacuation Center	Safe	Manlilisid	10.7533	124.9407	Capacity: ~250-400 persons (~50-80 families); designated southern valley shelter.	
